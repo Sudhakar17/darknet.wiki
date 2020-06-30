@@ -1,7 +1,7 @@
 **CFG-Parameters in the `[net]` section:**
 
 1. `[net]` section
-    * `batch=1` - number of samples (images, letters, ...) which will be precossed in one batch
+    * `batch=1` - number of samples (images, letters, ...) which will be processed in one batch
 
     * `subdivisions=1` - number of mini_batches in one batch, size `mini_batch = batch/subdivisions`, so GPU processes `mini_batch` samples at once, and the weights will be updated for `batch` samples (1 iteration processes `batch` images)
 
@@ -39,7 +39,7 @@
 
     * `max_crop=448` - maximum size of randomly cropped image (classification only)
 
-    * `aspect=.75` - aspect ration can be changed during croping from `0.75` - to `1/0.75` (classification only)
+    * `aspect=.75` - aspect ratio can be changed during cropping from `0.75` - to `1/0.75` (classification only)
 
     * `letter_box=1` - keeps aspect ratio of loaded images during training (detection training only, but to use it during detection-inference - use flag `-letter_box` at the end of detection command)
 
